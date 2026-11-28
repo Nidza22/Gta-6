@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 28.11.2026.
 
-24 različite potvrđene završene stavke (bez ranije evidentirane opreme).
+24 različite potvrđene završene stavke + 5 pronađenih komada opreme = 29 ukupno.
 
 ### Illegal Operations
 
@@ -84,11 +84,14 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Vapid DriveShaft Hustler
 - [x] Marquise Bernard
 
-### Ranije pronađena oprema
+### Oprema
 
 - [x] Scuba Gear
 - [x] Parachute
 - [x] Sniper Rifle
+- [x] Metal Detector
+- [x] Body Armor
+- [ ] Slim Jim
 
 ## Fajlovi
 
