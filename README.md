@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 28.11.2026.
 
-28 različite potvrđene završene stavke + 5 pronađenih komada opreme = 33 ukupno.
+29 različite potvrđene završene stavke + 5 pronađenih komada opreme = 34 ukupno.
 
 ### Illegal Operations
 
@@ -25,7 +25,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Hey Arnold!
 - [x] Island Dreams
 - [x] Feng Shui
-- [ ] Coming Home
+- [x] Coming Home
 - [ ] Clean Up After Donnie
 - [ ] Buck Me
 - [ ] Down to Earth
