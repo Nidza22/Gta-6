@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 28.11.2026.
 
-26 različite potvrđene završene stavke + 5 pronađenih komada opreme = 31 ukupno.
+27 različite potvrđene završene stavke + 5 pronađenih komada opreme = 32 ukupno.
 
 ### Illegal Operations
 
@@ -99,6 +99,17 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Nuestra Señora de la Ética Laxa
 - [ ] Nuestra Señora de la Noche
 - [ ] Nuestra Señora Lujuriosa
+
+### Unique Weapons
+
+- [ ] Unpacked Comshot 12
+- [x] Gun Nut SMS-01
+- [ ] Mahi Nipper .38
+- [ ] Donnie's H&L .38
+- [ ] Assassin Nipper .38
+- [ ] Smuggler Gorse 425
+- [ ] Drug Mule KZ-59
+- [ ] Mister Mangrove Laird 350
 
 ## Fajlovi
 
