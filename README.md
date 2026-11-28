@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 28.11.2026.
 
-24 različite potvrđene završene stavke + 5 pronađenih komada opreme = 29 ukupno.
+25 različite potvrđene završene stavke + 5 pronađenih komada opreme = 30 ukupno.
 
 ### Illegal Operations
 
@@ -83,6 +83,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Macizo Cigars
 - [x] Vapid DriveShaft Hustler
 - [x] Marquise Bernard
+- [x] Trening sa tegovima — Jasonova kuća
 
 ### Oprema
 
