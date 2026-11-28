@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 28.11.2026.
 
-27 različite potvrđene završene stavke + 5 pronađenih komada opreme = 32 ukupno.
+28 različite potvrđene završene stavke + 5 pronađenih komada opreme = 33 ukupno.
 
 ### Illegal Operations
 
@@ -82,7 +82,6 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Basketball Hoop — Jasonova kuća
 - [x] Macizo Cigars
 - [x] Vapid DriveShaft Hustler
-- [x] Marquise Bernard
 - [x] Trening sa tegovima — Jasonova kuća
 
 ### Oprema
@@ -110,6 +109,25 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [ ] Smuggler Gorse 425
 - [ ] Drug Mule KZ-59
 - [ ] Mister Mangrove Laird 350
+
+### Collectible Cards
+
+- [x] Aimie
+- [ ] Lupin de Juarez
+- [ ] Right Wing
+- [ ] Lionel Taber
+- [x] Marquise Bernard
+- [ ] Santiago Lopez
+- [ ] The Educated Woman
+- [ ] Jude Flores
+- [ ] Thelma
+- [ ] Georgia
+- [ ] Dartanyon Pearson
+- [ ] Carl Kasey
+- [ ] Death of Swallow
+- [ ] Drake
+- [ ] Remy Herbert
+- [ ] Wokester
 
 ## Fajlovi
 
