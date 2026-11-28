@@ -128,15 +128,15 @@
       },
       {
         "name": "Pick Up Groceries",
-        "done": false
+        "done": true
       },
       {
         "name": "Buy Flowers",
-        "done": false
+        "done": true
       },
       {
         "name": "Buy Lucia a Necklace",
-        "done": false
+        "done": true
       },
       {
         "name": "Get The Chop",
