@@ -1,0 +1,231 @@
+{
+  "updated": "2026-11-28",
+  "region": "Key Lento",
+  "chapter": 1,
+  "goal": "Official 100% first; important uniques and missables; no exhaustive chest or animal grind.",
+  "note": "Working checklist from conversation; game guide claims not independently reverified in this export.",
+  "groups": {
+    "illegal_operations": [
+      {
+        "name": "Exotic Animals Front",
+        "done": true
+      },
+      {
+        "name": "Fishing Shacks",
+        "done": true
+      }
+    ],
+    "main_missions": [
+      {
+        "name": "Prologue",
+        "done": true
+      },
+      {
+        "name": "Gone Fishing",
+        "done": true
+      },
+      {
+        "name": "Gear Up",
+        "done": true
+      },
+      {
+        "name": "Unwanted Attention",
+        "done": true
+      },
+      {
+        "name": "Lab Fees",
+        "done": true
+      },
+      {
+        "name": "Pipework",
+        "done": true
+      },
+      {
+        "name": "Just a Scratch",
+        "done": true
+      },
+      {
+        "name": "Hey Arnold!",
+        "done": true
+      },
+      {
+        "name": "Island Dreams",
+        "done": true
+      },
+      {
+        "name": "Feng Shui",
+        "done": true
+      },
+      {
+        "name": "Coming Home",
+        "done": false
+      },
+      {
+        "name": "Clean Up After Donnie",
+        "done": false
+      },
+      {
+        "name": "Buck Me",
+        "done": false
+      },
+      {
+        "name": "Down to Earth",
+        "done": false
+      },
+      {
+        "name": "Deposit Cash Into BuckMe",
+        "done": false
+      },
+      {
+        "name": "Save for the Future",
+        "done": false
+      },
+      {
+        "name": "Day Release",
+        "done": false
+      },
+      {
+        "name": "Clear Skies",
+        "done": false
+      },
+      {
+        "name": "Building a Life",
+        "done": false
+      },
+      {
+        "name": "Swamped",
+        "done": false
+      },
+      {
+        "name": "Don Gone",
+        "done": false
+      },
+      {
+        "name": "Recalibration",
+        "done": false
+      },
+      {
+        "name": "Tourist Trap",
+        "done": false
+      },
+      {
+        "name": "Home Sweet Home",
+        "done": false
+      },
+      {
+        "name": "Discharge Time",
+        "done": false
+      }
+    ],
+    "optional_missions": [
+      {
+        "name": "Get Shirley’s Rum",
+        "done": true
+      },
+      {
+        "name": "Steal the Scooter",
+        "done": false
+      },
+      {
+        "name": "Pick Up Groceries",
+        "done": false
+      },
+      {
+        "name": "Buy Flowers",
+        "done": false
+      },
+      {
+        "name": "Buy Lucia a Necklace",
+        "done": false
+      },
+      {
+        "name": "Get The Chop",
+        "done": false
+      },
+      {
+        "name": "Get Lucia’s Clothes",
+        "done": true
+      },
+      {
+        "name": "Catch a Bigger Fish",
+        "done": false
+      },
+      {
+        "name": "Meditate with Lucia",
+        "done": false
+      },
+      {
+        "name": "Find the Lost Drugs",
+        "done": false
+      },
+      {
+        "name": "Clock Out",
+        "done": false
+      },
+      {
+        "name": "Ring the Bell!",
+        "done": false
+      },
+      {
+        "name": "Donnie’s Lost Drugs",
+        "done": false
+      }
+    ],
+    "side_questlines": [
+      {
+        "name": "Kenton — Search the Dive Sites",
+        "done": false
+      },
+      {
+        "name": "Kenton — Check in with Kenton",
+        "done": false
+      },
+      {
+        "name": "Kirk — Skunk Apeology 101",
+        "done": false
+      },
+      {
+        "name": "Kirk — Search for Tree Effigies",
+        "done": false
+      },
+      {
+        "name": "Dr. Merle — The Final Flush",
+        "done": false
+      }
+    ],
+    "stick_ups": [
+      {
+        "name": "247 Gas",
+        "done": false
+      },
+      {
+        "name": "Key Lento Mini Mart",
+        "done": false
+      },
+      {
+        "name": "One Stop Liquor",
+        "done": false
+      },
+      {
+        "name": "Three Sheets Liquor",
+        "done": false
+      }
+    ]
+  },
+  "other_completed": [
+    "Orca: A Whole Different Animal",
+    "Lethal by Design",
+    "Body Copy",
+    "Ashes of Glory",
+    "Off the Hook",
+    "Basketball Hoop — Jasonova kuća",
+    "Macizo Cigars",
+    "Vapid DriveShaft Hustler",
+    "Marquise Bernard"
+  ],
+  "previously_found_equipment": [
+    "Scuba Gear",
+    "Parachute",
+    "Sniper Rifle"
+  ]
+}
