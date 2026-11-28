@@ -1,1 +1,98 @@
-# Gta-6
+# GTA VI — Road to 100%
+
+Tracker napretka. Key Lento, Chapter 1.
+
+Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i opcione misije, ključni unikati. Bez grindovanja svih chestova i životinja.
+
+## Stanje 28.11.2026.
+
+23 različite potvrđene završene stavke (bez ranije evidentirane opreme).
+
+### Illegal Operations
+
+- [x] Exotic Animals Front
+- [x] Fishing Shacks
+
+### Main Missions
+
+- [x] Prologue
+- [x] Gone Fishing
+- [x] Gear Up
+- [x] Unwanted Attention
+- [x] Lab Fees
+- [x] Pipework
+- [x] Just a Scratch
+- [x] Hey Arnold!
+- [x] Island Dreams
+- [x] Feng Shui
+- [ ] Coming Home
+- [ ] Clean Up After Donnie
+- [ ] Buck Me
+- [ ] Down to Earth
+- [ ] Deposit Cash Into BuckMe
+- [ ] Save for the Future
+- [ ] Day Release
+- [ ] Clear Skies
+- [ ] Building a Life
+- [ ] Swamped
+- [ ] Don Gone
+- [ ] Recalibration
+- [ ] Tourist Trap
+- [ ] Home Sweet Home
+- [ ] Discharge Time
+
+### Optional Missions
+
+- [x] Get Shirley’s Rum
+- [ ] Steal the Scooter
+- [ ] Pick Up Groceries
+- [ ] Buy Flowers
+- [ ] Buy Lucia a Necklace
+- [ ] Get The Chop
+- [x] Get Lucia’s Clothes
+- [ ] Catch a Bigger Fish
+- [ ] Meditate with Lucia
+- [ ] Find the Lost Drugs
+- [ ] Clock Out
+- [ ] Ring the Bell!
+- [ ] Donnie’s Lost Drugs
+
+### Side Questlines
+
+- [ ] Kenton — Search the Dive Sites
+- [ ] Kenton — Check in with Kenton
+- [ ] Kirk — Skunk Apeology 101
+- [ ] Kirk — Search for Tree Effigies
+- [ ] Dr. Merle — The Final Flush
+
+### Stick Ups
+
+- [ ] 247 Gas
+- [ ] Key Lento Mini Mart
+- [ ] One Stop Liquor
+- [ ] Three Sheets Liquor
+
+### Ostalo završeno
+
+- [x] Orca: A Whole Different Animal
+- [x] Lethal by Design
+- [x] Body Copy
+- [x] Ashes of Glory
+- [x] Off the Hook
+- [x] Basketball Hoop — Jasonova kuća
+- [x] Macizo Cigars
+- [x] Vapid DriveShaft Hustler
+- [x] Marquise Bernard
+
+### Ranije pronađena oprema
+
+- [x] Scuba Gear
+- [x] Parachute
+- [x] Sniper Rifle
+
+## Fajlovi
+
+- `progress.json`: potvrđeni napredak i radne liste misija.
+- `legacy/key-lento-tracker.html`: ranija mapa, nije sinhronizovana sa novim napretkom.
+
+Radne liste potiču iz razgovora; podaci iz vodiča nisu ponovo nezavisno provereni pri izvozu.
