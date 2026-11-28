@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 28.11.2026.
 
-30 različite potvrđene završene stavke + 5 pronađenih komada opreme = 35 ukupno.
+33 različite potvrđene završene stavke + 5 pronađenih komada opreme = 38 ukupno.
 
 ### Illegal Operations
 
@@ -45,9 +45,9 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 - [x] Get Shirley’s Rum
 - [ ] Steal the Scooter
-- [ ] Pick Up Groceries
-- [ ] Buy Flowers
-- [ ] Buy Lucia a Necklace
+- [x] Pick Up Groceries
+- [x] Buy Flowers
+- [x] Buy Lucia a Necklace
 - [x] Get The Chop
 - [x] Get Lucia’s Clothes
 - [ ] Catch a Bigger Fish
