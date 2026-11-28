@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 28.11.2026.
 
-25 različite potvrđene završene stavke + 5 pronađenih komada opreme = 30 ukupno.
+26 različite potvrđene završene stavke + 5 pronađenih komada opreme = 31 ukupno.
 
 ### Illegal Operations
 
@@ -93,6 +93,12 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Metal Detector
 - [x] Body Armor
 - [ ] Slim Jim
+
+### Podvodne lokacije
+
+- [x] Nuestra Señora de la Ética Laxa
+- [ ] Nuestra Señora de la Noche
+- [ ] Nuestra Señora Lujuriosa
 
 ## Fajlovi
 
