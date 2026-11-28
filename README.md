@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 28.11.2026.
 
-29 različite potvrđene završene stavke + 5 pronađenih komada opreme = 34 ukupno.
+30 različite potvrđene završene stavke + 5 pronađenih komada opreme = 35 ukupno.
 
 ### Illegal Operations
 
@@ -27,7 +27,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Feng Shui
 - [x] Coming Home
 - [ ] Clean Up After Donnie
-- [ ] Buck Me
+- [x] Buck Me
 - [ ] Down to Earth
 - [ ] Deposit Cash Into BuckMe
 - [ ] Save for the Future
