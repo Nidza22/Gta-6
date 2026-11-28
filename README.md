@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 28.11.2026.
 
-23 različite potvrđene završene stavke (bez ranije evidentirane opreme).
+24 različite potvrđene završene stavke (bez ranije evidentirane opreme).
 
 ### Illegal Operations
 
@@ -48,7 +48,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [ ] Pick Up Groceries
 - [ ] Buy Flowers
 - [ ] Buy Lucia a Necklace
-- [ ] Get The Chop
+- [x] Get The Chop
 - [x] Get Lucia’s Clothes
 - [ ] Catch a Bigger Fish
 - [ ] Meditate with Lucia
