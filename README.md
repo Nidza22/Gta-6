@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 29.11.2026.
 
-37 različite potvrđene završene stavke + 5 pronađenih komada opreme = 42 ukupno.
+40 različite potvrđene završene stavke + 5 pronađenih komada opreme = 45 ukupno.
 
 ### Illegal Operations
 
@@ -95,9 +95,13 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ### Podvodne lokacije
 
+- [x] Urca de Santa Sierra
+
+- [x] Urca de Cinco Torres
+
 - [x] Nuestra Señora de la Ética Laxa
 - [ ] Nuestra Señora de la Noche
-- [ ] Nuestra Señora Lujuriosa
+- [x] Nuestra Señora Lujuriosa
 
 ### Unique Weapons
 
