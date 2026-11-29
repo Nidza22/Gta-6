@@ -210,6 +210,116 @@
         "name": "Three Sheets Liquor",
         "done": false
       }
+    ],
+    "standout_vehicles": [
+      {
+        "name": "Vapid DriveShaft Hustler",
+        "done": true,
+        "evidence": "Weapon/vehicle collection screenshots, 2026-11-29"
+      },
+      {
+        "name": "Twinstripe Vigero",
+        "done": true,
+        "evidence": "Weapon/vehicle collection screenshots, 2026-11-29"
+      },
+      {
+        "name": "Shrimp and Save Shifter",
+        "done": true,
+        "evidence": "Weapon/vehicle collection screenshots, 2026-11-29"
+      },
+      {
+        "name": "Cousin Carlo's Akane",
+        "done": true,
+        "evidence": "Weapon/vehicle collection screenshots, 2026-11-29"
+      },
+      {
+        "name": "Flower Child Woodland",
+        "done": true,
+        "evidence": "Weapon/vehicle collection screenshots, 2026-11-29"
+      },
+      {
+        "name": "Revolutionary Azure",
+        "done": true,
+        "evidence": "Weapon/vehicle collection screenshots, 2026-11-29"
+      },
+      {
+        "name": "Rainbow Ripple L20S",
+        "done": true,
+        "evidence": "Weapon/vehicle collection screenshots, 2026-11-29"
+      },
+      {
+        "name": "Rudolph Tao",
+        "done": true,
+        "evidence": "Weapon/vehicle collection screenshots, 2026-11-29"
+      },
+      {
+        "name": "Spiderweb Coquette",
+        "done": false,
+        "status": "unconfirmed"
+      },
+      {
+        "name": "Tropic Dawn Youga",
+        "done": false,
+        "status": "unconfirmed"
+      },
+      {
+        "name": "Imponte Turbo Ruiner",
+        "done": false,
+        "status": "unconfirmed"
+      },
+      {
+        "name": "Street Art Squalo",
+        "done": false,
+        "status": "unconfirmed"
+      },
+      {
+        "name": "Blazin' Phoenix",
+        "done": false,
+        "status": "unconfirmed"
+      }
+    ],
+    "unique_weapons": [
+      {
+        "name": "Kingfishers W-22",
+        "done": true,
+        "evidence": "Jason's Weapon Locker screenshot, 2026-11-29"
+      },
+      {
+        "name": "Mahi Nipper .38",
+        "done": true,
+        "evidence": "Jason's Weapon Locker screenshot, 2026-11-29"
+      },
+      {
+        "name": "Gun Nut SMS-01",
+        "done": true,
+        "evidence": "Jason's Weapon Locker screenshot, 2026-11-29"
+      },
+      {
+        "name": "Kingfishers Akulus",
+        "done": true,
+        "evidence": "Jason's Weapon Locker screenshot, 2026-11-29"
+      },
+      {
+        "name": "Darknite Drifter",
+        "done": true,
+        "evidence": "Jason's Weapon Locker screenshot, 2026-11-29"
+      },
+      {
+        "name": "Unpacked Comshot 12",
+        "done": true,
+        "evidence": "Jason's Weapon Locker screenshot, 2026-11-29"
+      },
+      {
+        "name": "Donnie's H&L .38",
+        "done": false,
+        "status": "missed",
+        "note": "User confirms missed in Chapter 1"
+      },
+      {
+        "name": "Mister Mangrove Laird 350",
+        "done": false,
+        "status": "unconfirmed"
+      }
     ]
   },
   "other_completed": [
@@ -220,18 +330,17 @@
     "Off the Hook",
     "Basketball Hoop — Jasonova kuća",
     "Macizo Cigars",
-    "Vapid DriveShaft Hustler",
     "Marquise Bernard",
     "Trening sa tegovima — Jasonova kuća",
     "Nuestra Señora de la Ética Laxa",
-    "Gun Nut SMS-01",
     "Aimie",
     "Urca de Cinco Torres",
     "Urca de Santa Sierra",
     "Nuestra Señora Lujuriosa",
     "Nuestra Señora de la Noche",
     "Stunt Jump — Key Lento Bridge East",
-    "Stunt Jump — Key Lento Bridge West"
+    "Stunt Jump — Key Lento Bridge West",
+    "DriveShaft Gauntlet — Grayson"
   ],
   "previously_found_equipment": [
     "Scuba Gear",
@@ -254,5 +363,6 @@
   },
   "chapter_completed": true,
   "chapter_completed_date": "2026-11-29",
-  "chapter_completion_note": "User confirmed Chapter 1 finished on 2026-11-29. Remaining unchecked main mission labels are from an unverified working list and are not assumed completed or confirmed as Chapter 1 missions."
+  "chapter_completion_note": "User confirmed Chapter 1 finished on 2026-11-29. Remaining unchecked main mission labels are from an unverified working list and are not assumed completed or confirmed as Chapter 1 missions.",
+  "collection_note": "Regional working lists are provisional, not verified exhaustive totals. Two prior completed entries moved from other_completed to their dedicated groups to avoid double-counting. Weapons include nearby regions; vehicles are Key Lento only."
 }
