@@ -6,6 +6,10 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 29.11.2026.
 
+**Chapter 1: završen — potvrđeno 29.11.2026.**
+
+Preostali nečekirani nazivi glavnih misija iz radne liste nisu potvrđeni kao deo Chaptera 1; ne računaju se kao dokaz da chapter nije završen.
+
 45 različite potvrđene završene stavke + 5 pronađenih komada opreme = 50 ukupno.
 
 ### Illegal Operations
