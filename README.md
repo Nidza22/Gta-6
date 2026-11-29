@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 29.11.2026.
 
-35 različite potvrđene završene stavke + 5 pronađenih komada opreme = 40 ukupno.
+36 različite potvrđene završene stavke + 5 pronađenih komada opreme = 41 ukupno.
 
 ### Illegal Operations
 
@@ -52,7 +52,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Get Lucia’s Clothes
 - [ ] Catch a Bigger Fish
 - [ ] Meditate with Lucia
-- [ ] Find the Lost Drugs
+- [x] Find the Lost Drugs
 - [ ] Clock Out
 - [ ] Ring the Bell!
 - [ ] Donnie’s Lost Drugs
