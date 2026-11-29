@@ -254,18 +254,18 @@
       },
       {
         "name": "Spiderweb Coquette",
-        "done": false,
-        "status": "unconfirmed"
+        "done": true,
+        "evidence": "User confirmed found, 2026-11-30"
       },
       {
         "name": "Tropic Dawn Youga",
-        "done": false,
-        "status": "unconfirmed"
+        "done": true,
+        "evidence": "User confirmed found, 2026-11-30"
       },
       {
         "name": "Imponte Turbo Ruiner",
-        "done": false,
-        "status": "unconfirmed"
+        "done": true,
+        "evidence": "User confirmed found, 2026-11-30"
       },
       {
         "name": "Street Art Squalo",
@@ -275,7 +275,8 @@
       {
         "name": "Blazin' Phoenix",
         "done": false,
-        "status": "unconfirmed"
+        "status": "unconfirmed",
+        "note": "Chapter 1 Unwanted Attention; reported obtainable later as reward for Cal's fishing challenges. Not yet verified in user's game."
       }
     ],
     "unique_weapons": [
