@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "region": "Key Lento",
   "chapter": 1,
   "goal": "Official 100% first; important uniques and missables; no exhaustive chest or animal grind.",
@@ -321,6 +321,14 @@
         "done": false,
         "status": "unconfirmed"
       }
+    ],
+    "port_gellhorn_side_quests": [
+      {
+        "name": "Gellhorn's Missing Tourists",
+        "done": true,
+        "completed_date": "2026-11-30",
+        "evidence": "User confirmed quest finale and collection of Alvan's glasses."
+      }
     ]
   },
   "other_completed": [
@@ -341,7 +349,8 @@
     "Nuestra Señora de la Noche",
     "Stunt Jump — Key Lento Bridge East",
     "Stunt Jump — Key Lento Bridge West",
-    "DriveShaft Gauntlet — Grayson"
+    "DriveShaft Gauntlet — Grayson",
+    "Alvan West's glasses"
   ],
   "previously_found_equipment": [
     "Scuba Gear",
