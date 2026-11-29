@@ -269,8 +269,8 @@
       },
       {
         "name": "Street Art Squalo",
-        "done": false,
-        "status": "unconfirmed"
+        "done": true,
+        "evidence": "Vehicle collection screenshot, 2026-11-29"
       },
       {
         "name": "Blazin' Phoenix",
