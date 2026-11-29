@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 29.11.2026.
 
-41 različite potvrđene završene stavke + 5 pronađenih komada opreme = 46 ukupno.
+43 različite potvrđene završene stavke + 5 pronađenih komada opreme = 48 ukupno.
 
 ### Illegal Operations
 
@@ -132,6 +132,14 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [ ] Drake
 - [ ] Remy Herbert
 - [ ] Wokester
+
+### Stunt Jumps
+
+- [x] Stunt Jump — Key Lento Bridge East (visina 17 m, dužina 48 m)
+- [x] Stunt Jump — Key Lento Bridge West (visina 19 m, dužina 85 m)
+- [ ] Stunt Jump — Schlott Construction
+
+Oba skoka na mostu povezana — potvrđeno na slikama iz igre.
 
 ## Fajlovi
 
