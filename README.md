@@ -6,7 +6,7 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 
 ## Stanje 29.11.2026.
 
-43 različite potvrđene završene stavke + 5 pronađenih komada opreme = 48 ukupno.
+45 različite potvrđene završene stavke + 5 pronađenih komada opreme = 50 ukupno.
 
 ### Illegal Operations
 
@@ -30,8 +30,8 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Buck Me
 - [x] Down to Earth
 - [x] Deposit Cash Into BuckMe
-- [ ] Save for the Future
-- [ ] Day Release
+- [x] Save for the Future
+- [x] Day Release
 - [ ] Clear Skies
 - [ ] Building a Life
 - [ ] Swamped
