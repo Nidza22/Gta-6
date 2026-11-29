@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "region": "Key Lento",
   "chapter": 1,
   "goal": "Official 100% first; important uniques and missables; no exhaustive chest or animal grind.",
@@ -62,7 +62,7 @@
       },
       {
         "name": "Clean Up After Donnie",
-        "done": false
+        "done": true
       },
       {
         "name": "Buck Me",
@@ -70,7 +70,7 @@
       },
       {
         "name": "Down to Earth",
-        "done": false
+        "done": true
       },
       {
         "name": "Deposit Cash Into BuckMe",
