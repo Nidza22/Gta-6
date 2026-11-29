@@ -4,9 +4,9 @@ Tracker napretka. Key Lento, Chapter 1.
 
 Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i opcione misije, ključni unikati. Bez grindovanja svih chestova i životinja.
 
-## Stanje 28.11.2026.
+## Stanje 29.11.2026.
 
-33 različite potvrđene završene stavke + 5 pronađenih komada opreme = 38 ukupno.
+35 različite potvrđene završene stavke + 5 pronađenih komada opreme = 40 ukupno.
 
 ### Illegal Operations
 
@@ -26,9 +26,9 @@ Cilj: zvaničnih 100% pre dodatnog kompletiranja. Prioritet: operacije, glavne i
 - [x] Island Dreams
 - [x] Feng Shui
 - [x] Coming Home
-- [ ] Clean Up After Donnie
+- [x] Clean Up After Donnie
 - [x] Buck Me
-- [ ] Down to Earth
+- [x] Down to Earth
 - [ ] Deposit Cash Into BuckMe
 - [ ] Save for the Future
 - [ ] Day Release
