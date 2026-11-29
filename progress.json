@@ -78,11 +78,11 @@
       },
       {
         "name": "Save for the Future",
-        "done": false
+        "done": true
       },
       {
         "name": "Day Release",
-        "done": false
+        "done": true
       },
       {
         "name": "Clear Skies",
