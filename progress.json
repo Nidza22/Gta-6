@@ -229,7 +229,9 @@
     "Urca de Cinco Torres",
     "Urca de Santa Sierra",
     "Nuestra Señora Lujuriosa",
-    "Nuestra Señora de la Noche"
+    "Nuestra Señora de la Noche",
+    "Stunt Jump — Key Lento Bridge East",
+    "Stunt Jump — Key Lento Bridge West"
   ],
   "previously_found_equipment": [
     "Scuba Gear",
@@ -237,5 +239,17 @@
     "Sniper Rifle",
     "Metal Detector",
     "Body Armor"
-  ]
+  ],
+  "stunt_jump_records": {
+    "Stunt Jump — Key Lento Bridge East": {
+      "height_m": 17,
+      "distance_m": 48,
+      "chain_both_jumps": true
+    },
+    "Stunt Jump — Key Lento Bridge West": {
+      "height_m": 19,
+      "distance_m": 85,
+      "chain_both_jumps": true
+    }
+  }
 }
