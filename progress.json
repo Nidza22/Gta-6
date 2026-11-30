@@ -182,15 +182,23 @@
       },
       {
         "name": "Kirk — Skunk Apeology 101",
-        "done": false
+        "done": true,
+        "note": "Questline finale confirmed by user, 2026-11-30."
       },
       {
         "name": "Kirk — Search for Tree Effigies",
-        "done": false
+        "done": true,
+        "note": "Questline finale confirmed by user, 2026-11-30."
       },
       {
         "name": "Dr. Merle — The Final Flush",
         "done": false
+      },
+      {
+        "name": "Kirk — Help Kirk Find Mr. Mangrove",
+        "done": true,
+        "completed_date": "2026-11-30",
+        "outcome": "User let Ape eat Kirk; collected rifle."
       }
     ],
     "stick_ups": [
@@ -318,8 +326,8 @@
       },
       {
         "name": "Mister Mangrove Laird 350",
-        "done": false,
-        "status": "unconfirmed"
+        "done": true,
+        "evidence": "User confirmed collected, 2026-11-30"
       }
     ],
     "port_gellhorn_side_quests": [
