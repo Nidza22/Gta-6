@@ -31,16 +31,18 @@
       {
         "name": "Stash House (Port Gellhorn)",
         "region": "Port Gellhorn",
-        "done": false,
-        "status": "partially_confirmed",
-        "note": "User confirmed collected rifle on return and earlier cash from safe and ventilation; full completion not independently confirmed."
+        "done": true,
+        "status": "completed",
+        "note": "User explicitly confirmed location completed, including previously collected rifle and cash.",
+        "completed_date": "2026-12-01"
       },
       {
         "name": "La Cascara Motel",
         "region": "Port Gellhorn",
-        "done": false,
-        "status": "partially_confirmed",
-        "note": "User collected unique car but it overturned before registration; other key valuables not separately confirmed."
+        "done": true,
+        "status": "completed",
+        "note": "User explicitly confirmed location completed; permanent vehicle registration not separately confirmed.",
+        "completed_date": "2026-12-01"
       },
       {
         "name": "Farm Fix Meth Lab",
