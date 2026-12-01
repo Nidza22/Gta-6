@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "region": "Key Lento",
   "chapter": 1,
   "goal": "Official 100% first; important uniques and missables; no exhaustive chest or animal grind.",
@@ -13,6 +13,13 @@
       {
         "name": "Fishing Shacks",
         "done": true
+      },
+      {
+        "name": "Hit Kingpin Bowling",
+        "region": "Port Gellhorn",
+        "done": true,
+        "completed_date": "2026-12-01",
+        "note": "User confirmed Done following three-item key valuables checklist; individual items not separately confirmed."
       }
     ],
     "main_missions": [
