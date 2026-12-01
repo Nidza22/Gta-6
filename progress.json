@@ -41,6 +41,12 @@
         "done": false,
         "status": "partially_confirmed",
         "note": "User collected unique car but it overturned before registration; other key valuables not separately confirmed."
+      },
+      {
+        "name": "Farm Fix Meth Lab",
+        "done": true,
+        "completed_date": "2026-12-01",
+        "note": "User confirmed Done after the three-key-valuables checklist and Kyle encounter; individual item names and vehicle registration not separately verified."
       }
     ],
     "main_missions": [
